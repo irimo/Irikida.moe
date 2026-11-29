@@ -279,3 +279,495 @@ color:green;
 font-size:13pt;
 color:brown;
 }
+
+body {
+  margin: 0;
+  padding: 0;
+  line-height: 2em;
+  font-family: sans-serif;
+  color: #555555;
+}
+
+
+body a,
+body a:link {
+    color: #0059ad;
+}
+
+body a:hover,
+body a:active,
+body a:visited {
+    color: #ae74c2;
+}
+
+img {
+    border: 0;
+}
+
+.di-bottom-back img {
+    width: 80px;
+    height: 80px;
+}
+
+/*********************
+* INDEX
+*********************/
+a,
+a:visited {
+  text-decoration: none;
+  color: inherit;
+}
+
+h1.di-title-index
+ {
+    color: #2a83a2;
+    font-size: 40pt;
+    text-shadow: #a0d8ef 4px 4px;
+    vertical-align: middle;
+    margin: 20px;
+}
+h1.di-title-index a {
+    color: #2a83a2;
+}
+
+.di-index-contain {
+   width: 100%;
+   margin: 0;
+   padding: 5px 0;
+}
+
+.di-caption-index {
+    color: #56564b;
+    font-size: 12pt;
+    padding: 10px 1.9em;
+    margin: 20px 0 0 20pt;
+}
+
+.di-footer-index {
+    text-align: left;
+    font-size: 12pt;
+    margin: 10px;
+    padding: 20px 1.9em 20px 34pt;
+}
+
+.di-menu ul {
+    list-style:none;
+    margin: 0;
+    padding-left: 0;
+}
+
+.di-top-picture {
+    width: 300px;
+    height: 300px;
+    background-image: url("./images/top/top240910.jpg");
+    background-size: 300px;
+}
+
+.di-menu li,
+.di-contentspage-title {
+    width: 100%;
+    opacity: 0.58;
+    font-size: 20pt;
+    margin: 1em 0;
+    padding: .5em 0;
+    background: -webkit-gradient(
+        linear, left top, right top,
+        color-stop(0, #f5b1aa),
+        color-stop(30%, #ee827c),
+        color-stop(100%, #b44c97)
+    );
+
+    background: linear-gradient(
+        to right,
+        #f5b1aa,
+        #ee827c 30%,
+        #b44c97 100%
+    );
+}
+
+.di-menu li,
+.di-menu li a,
+.di-menu li a:link,
+.di-menu li a:active,
+.di-menu li a:visited,
+.di-contentspage-title {
+    color: #fff;
+    text-decoration: none;
+    width: 100%;
+    display:block;
+    text-indent: 1em;
+    font-weight: normal;
+}
+.di-menu li.di-nolink {
+  color: #333;
+}
+
+.di-menu li a:hover {
+    color: #000;
+}
+
+.di-menu-index.di-menu li a:hover::after {
+    color: #b8d200;
+    content:"*";
+}
+
+.di-top-icon {
+  width: 75px;
+  height: 75px;
+  margin: 4px;
+  border-radius: 50%;
+  vertical-align: middle;
+}
+
+.di-top-icon-mini {
+  width: 90px;
+  height: 90px;
+  margin: 4px;
+  border-radius: 50%;
+  vertical-align: middle;
+}
+
+.di-top-profile {
+  margin: 0;
+}
+
+.di-top-profile-include {
+    padding: 20px 20px 20px 24pt;
+    margin: 20px;
+    background: rgba(255,255,255,0.3);
+}
+.di-souvenir-include {
+  margin: 40pt 40pt 40pt 44pt;
+  padding: 0;
+  background: rgba(255,255,255,0.3);
+}
+.di-title-string {
+    font-size: 38pt;
+}
+.di-title-icon {
+    font-size: 46pt !important;
+    padding: 0 !important;
+    margin: 0 !important;
+}
+
+/*********PAGES HEADER************/
+
+body.di-body-pages {
+    width: 100%;
+    margin: 0;
+}
+
+.di-content-pages {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+.di-header-pages {
+    width: 100%;
+    position: fixed;
+    top: 0;
+    margin: 0;
+    background-color: #fff;
+    opacity: .8;
+}
+
+.di-header-pages h1.di-title {
+    color: #e6b422;
+    font-size: 20pt;
+    text-shadow: #c1e4e9 4px 4px;
+    vertical-align: middle;
+    float: left;
+    margin: 0;
+    padding: 0 2em;
+}
+
+.di-header-pages h1.di-title a {
+    color: #e6b422;
+    text-decoration: none;
+}
+
+.di-header-pages h1.di-title a:hover {
+    color: #ae74c2;
+}
+
+.di-header-pages h1 img {
+    width: 25px;
+    height: 25px;
+}
+
+.di-header-pages{
+    float:left;
+    margin: 0;
+    padding: 0 1em;
+}
+
+.di-header-pages ul {
+    padding: 0 2em;
+}
+
+.di-header-pages li,
+ {
+    display: inline;
+    white-space: nowrap;
+    background: none;
+    font-size: 10pt;
+    margin: 0px;
+    padding: .1em 1em;
+    color: #227766;
+}
+
+.di-header-pages .di-menu li a,
+.di-header-pages .di-menu li a:link,
+.di-header-pages .di-menu li a:active,
+.di-header-pages .di-menu li a:visited {
+    color: #227766;
+    text-decoration: none;
+}
+.di-header-pages .di-menu li a:hover {
+    color: #ae74c2;
+}
+
+.di-content-pages {
+    margin: 100px 0 0 0;
+    padding: 0px;
+}
+
+/*********PAGES CONTENTS************/
+
+.di-content-pages h2 {
+    opacity: 0.58;
+    font-size: 20pt;
+    margin: 20px 0;
+    padding: .3em 1.4em;
+    color: #fff;
+    background: -webkit-gradient(
+        linear, left top, right top,
+        color-stop(0, #82b8b1),
+        color-stop(30%, #378f83),
+        color-stop(100%, #dae0ce)
+    );
+
+    background: linear-gradient(
+        to right,
+        #82b8b1,
+        #378f83 30%,
+        #dae0ce 100%
+    );
+}
+.di-content-pages h2 span::after {
+    color: #ffa3b6;
+    content:"*";
+}
+
+.di-content-pages .di-content-letters {
+    margin-left: 30px;
+    margin-bottom: 80px;
+}
+
+.di-content-pages table th {
+    text-align: left;
+    vertical-align: top;
+    background-color: #fff;
+    font-weight: lighter;
+}
+.di-content-pages th,
+.di-content-pages td,
+.di-content-pages table {
+    margin: 0;
+    border: 0;
+    padding: .4em 1em;
+}
+
+.di-content-pages table {
+    margin: 24px 0;
+}
+
+.di-profile-caption {
+  color: #2ca9e1;
+  font-size: 2em;
+  line-height: 2em;
+}
+
+.di-content-pages th,
+.di-content-pages td {
+    border: 1px solid #ccc;
+}
+
+.di-content-pages small {
+    font-size: .75em;
+}
+
+.di-content-pages img {
+    border: 0;
+}
+
+.di-souvenir-passapple {
+  height: 500px;
+  width: auto;
+}
+
+.di-gallery-wrap img {
+    max-width: calc(100vw - 20px);
+    max-height: 100vw;
+    padding: 0;
+    margin: 0 -40pt 0 -46pt;
+}
+.di-gallery-wrap {
+    margin: 0;
+    padding: 0;
+    margin-bottom: 20%;
+}
+
+.di-comic-wrap img {
+    max-width: calc(100vw - 20px);
+    max-height: 100vw;
+    padding: 0;
+    margin: 0;
+}
+.di-comic-wrap {
+    margin: 0;
+    padding: 0;
+    margin-bottom: 20%;
+}
+.di-top-profile-include a{
+    text-decoration: underline;
+}
+.di-qr {
+    width: 200px;
+    height: auto;
+}
+
+/**$AA****/
+.di-school-profile-img {
+    width: calc(100vw - 20px - 40pt);
+    height: auto;
+    max-width: 400px;
+    padding: 0;
+    margin: 0;
+}
+/* ベース設定 */
+body {
+  background: #f8fafc;
+  font-family: 'Segoe UI', 'Hiragino Sans', 'Meiryo', sans-serif;
+  color: #222;
+  margin: 0;
+  padding: 0;
+}
+
+.di-index-contain {
+  max-width: 800px;
+  margin: 40px auto;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+  padding: 32px 24px;
+}
+
+header h1 {
+  font-size: 2.2em;
+  margin-bottom: 0.2em;
+  letter-spacing: 0.05em;
+}
+
+.di-title-index a {
+  text-decoration: none;
+  color: #2b7cff;
+}
+
+.di-contentspage-title {
+  font-size: 1.3em;
+  color: #444;
+  margin-bottom: 1.5em;
+  display: flex;
+  align-items: center;
+  gap: 0.4em;
+}
+
+section {
+  margin-bottom: 2.2em;
+}
+
+h3 {
+  font-size: 1.15em;
+  color: #2b7cff;
+  margin-top: 1.5em;
+  margin-bottom: 0.7em;
+  border-left: 4px solid #2b7cff;
+  padding-left: 0.5em;
+  background: #f0f7ff;
+  border-radius: 4px;
+}
+
+ul {
+  padding-left: 1.2em;
+  margin-bottom: 1em;
+}
+
+li {
+  margin-bottom: 0.5em;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1em 0;
+  background: #f6faff;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+table td, table th {
+  border: 1px solid #dbeafe;
+  padding: 0.7em 0.5em;
+  font-size: 0.98em;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid #e5e7eb;
+  margin: 2em 0;
+}
+
+.di-qr {
+  width: 140px;
+  height: auto;
+  margin: 1em 0;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+}
+
+.di-school-profile-img {
+  width: 120px;
+  height: auto;
+  border-radius: 50%;
+  margin: 1em 0;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+}
+
+a {
+  color: #2b7cff;
+  text-decoration: underline;
+  transition: color 0.2s;
+}
+a:hover {
+  color: #1e40af;
+  text-decoration: none;
+}
+
+/* レスポンシブ対応 */
+@media (max-width: 600px) {
+  .di-index-contain {
+    padding: 16px 6px;
+  }
+  header h1 {
+    font-size: 1.4em;
+  }
+  .di-school-profile-img, .di-qr {
+    width: 90px;
+  }
+  table td, table th {
+    font-size: 0.92em;
+    padding: 0.5em 0.3em;
+  }
+}
